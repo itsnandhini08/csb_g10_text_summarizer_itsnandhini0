@@ -1,5 +1,4 @@
-🔗c project live link: https://onecompiler.com/c
-
+🔗c project live link: https://pz.run/4V42gsXQWGoVT
 
 
 📁 GitHub la ippadi podu:
